@@ -2,5 +2,6 @@
   "git-vault-sync",
   "ink",
   "emoji-shortcodes",
-  "obsidian-excalidraw-plugin"
+  "obsidian-excalidraw-plugin",
+  "obsidian-livesync"
 ]
